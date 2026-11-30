@@ -1,6 +1,6 @@
 {
   "name": "d-stack",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Skills for sharper questions, primary-source research, learning, clear writing, and delegated tool work.",
   "skills": "./skills/",
   "author": {
@@ -13,7 +13,7 @@
   "interface": {
     "displayName": "d-stack",
     "shortDescription": "Research, write, delegate",
-    "longDescription": "Fifteen Markdown workflows for primary-source research, learning, questioning plans, finding reading material, writing clear prose, and operating Claude Code and Codex as services. For Claude Code and Codex users. Operator requires an authenticated coding-agent CLI and the tools its task needs. Some skills require interactive question tools; grill-with-docs also requires the upstream domain-modeling skill. No MCP server or account connection is bundled.",
+    "longDescription": "Sixteen Markdown workflows for primary-source research, learning, questioning plans, finding reading material, writing clear prose, and operating Claude Code and Codex as services. For Claude Code and Codex users. Operator requires an authenticated coding-agent CLI and the tools its task needs. Some skills require interactive question tools. No MCP server or account connection is bundled.",
     "developerName": "Shomo",
     "category": "Productivity",
     "capabilities": [

@@ -7,7 +7,7 @@ Researched 2026-10-16 from current official documentation and registry READMEs, 
 The current [Claude Code publishing guide](https://code.claude.com/docs/en/plugins/publish#submit-to-anthropics-directory) directs public submissions to [Anthropic's developer portal](https://claude.ai/directory/manage). The [portal walkthrough](https://claude.com/docs/plugins/submit#submit-a-plugin) accepts a GitHub plugin bundle and describes these steps:
 
 1. Use an eligible paid Claude plan. Pro/Max users can submit personally; Team/Enterprise require an Owner or the permitted Enterprise Directory role. Connect a GitHub account with push access to `shomoD9/d-stack` in the Claude organization that will submit.
-2. Read the [pre-submission checklist](https://claude.com/docs/plugins/pre-submission-checklist), directory terms, and directory policy linked by the walkthrough. Review tool assumptions and the external `domain-modeling` dependency before presenting this bundle as usable across all Claude surfaces.
+2. Read the [pre-submission checklist](https://claude.com/docs/plugins/pre-submission-checklist), directory terms, and directory policy linked by the walkthrough. Review tool assumptions before presenting this bundle as usable across all Claude surfaces.
 3. Run `claude plugin validate . --strict` and `claude plugin validate .claude-plugin/plugin.json --strict`; confirm CI passes on the intended commit. Local validation does not cover all directory rules.
 4. At the portal, select **Submit new → Plugin bundle**. Repository: `https://github.com/shomoD9/d-stack`. Plugin path: leave blank (repo root). Branch or tag: `v1.0.1` for the reviewed release, or `main` if intentionally tracking future commits.
 5. Select **Validate**. Fix blocking findings in the repo and validate the resulting commit again. Review **Listing details**, which comes from the manifest and README.
@@ -62,7 +62,7 @@ This text describes the current main branch, including unreleased skills. When s
 
 **Description:**
 
-> d-stack bundles fifteen skills for primary-source research, learning, questioning plans, finding reading material, writing clear prose, and operating Claude Code and Codex as services. Skills are Markdown workflows with supporting resources for Claude Code and Codex. No MCP server, service account, or credential is bundled. The operator workflow requires an authenticated coding-agent CLI and access to the tools its task needs. Some workflows require interactive question tools, and grill-with-docs additionally requires the upstream domain-modeling skill. Matt Pocock's and Oskar Austegard's upstream work and Felix Rieseberg's inspiration are credited in the repository; MIT notices are retained.
+> d-stack bundles sixteen skills for primary-source research, learning, questioning plans, finding reading material, writing clear prose, and operating Claude Code and Codex as services. Skills are Markdown workflows with supporting resources for Claude Code and Codex. No MCP server, service account, or credential is bundled. The operator workflow requires an authenticated coding-agent CLI and access to the tools its task needs. Some workflows require interactive question tools. Matt Pocock's and Oskar Austegard's upstream work and Felix Rieseberg's inspiration are credited in the repository; MIT notices are retained.
 
 **Verification and reviewer notes:**
 

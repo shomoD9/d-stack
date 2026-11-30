@@ -34,6 +34,10 @@ run --claude --skill grill-me
 test -f "$HOME/.claude/skills/grilling/SKILL.md"
 run --claude --skill grill-me --uninstall
 test -f "$HOME/.claude/skills/grilling/SKILL.md"
+run --claude --skill grill-with-docs
+test -f "$HOME/.claude/skills/domain-modeling/ADR-FORMAT.md"
+test -f "$HOME/.claude/skills/grilling/SKILL.md"
+run --claude --skill grill-with-docs --uninstall
 run --all --uninstall
 # An unowned collision fails before any selected skill is written.
 mkdir -p "$HOME/.agents/skills/research"

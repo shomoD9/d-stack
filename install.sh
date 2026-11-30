@@ -81,7 +81,9 @@ if [[ -n $skill ]]; then
   [[ -f $source_root/skills/$skill/SKILL.md ]] || fail "unknown skill: $skill"
   names+=("$skill")
   case "$skill" in
-    grill-me|grill-with-docs|loop-me|wayfinder) names+=(grilling) ;;
+    # grill-with-docs and wayfinder also call domain-modeling.
+    grill-with-docs|wayfinder) names+=(grilling domain-modeling) ;;
+    grill-me|loop-me) names+=(grilling) ;;
   esac
 else
   for folder in "$source_root"/skills/*; do
@@ -115,7 +117,4 @@ for root in "${roots[@]}"; do
     printf 'Installed %s\n' "$dest"
   done
 done
-if [[ -z $skill || $skill == grill-with-docs ]]; then
-  printf '%s\n' 'Note: grill-with-docs also needs upstream domain-modeling; see README.'
-fi
 printf '%s\n' 'Start a new agent session to discover installed skills.'

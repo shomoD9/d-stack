@@ -10,6 +10,7 @@ These skills are byte-identical to the upstream or to Shomo's local copies of th
 
 - `grill-me`
 - `grill-with-docs`
+- `domain-modeling` (upstream commit 9d775f4)
 - `wayfinder`
 - `research`
 - `teach`

@@ -17,7 +17,7 @@ Ship d-stack 1.0.1 as a documented, reversible skill distribution for Claude Cod
 - Current Codex docs specify `.agents/skills` under the user’s home directory; the installer uses that path. The current docs also support `.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json`; CLI marketplace registration is distinct from desktop installation.
 - `openai/skills` now marks itself deprecated and points to `openai/plugins`. Do not propose a registry PR to the deprecated repository.
 - Current Claude publishing docs and the official marketplace README describe different submission channels. Preserve that distinction in the submission guide.
-- `grill-with-docs` references upstream `domain-modeling`, which is not bundled. Keep that dependency limitation visible; do not silently import extra workflows.
+- `grill-with-docs` references upstream `domain-modeling`. Through 1.0.1 it was not bundled; 1.1.0 bundles it verbatim from mattpocock/skills commit 9d775f4, and the installer adds it to `grill-with-docs` and `wayfinder` selections.
 - LICENSE is MIT, copyright 2026 Shomo. The Matt Pocock MIT notice remains in THIRD_PARTY_NOTICES.md. A generic wording change in the original writing skill removes a public-content scan hit without changing its instruction.
 
 ## Historical 1.0.0 verification
